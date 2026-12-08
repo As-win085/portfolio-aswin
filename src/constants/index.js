@@ -24,7 +24,7 @@ const navOther = [
   },
 
   {
-    name: "Resume Updated",
+    name: "Resume",
     link: "https://drive.google.com/file/d/1uNDlksFJG76zEI-zCEGkU7fV23neAnqL/view?usp=sharing",
   },
 ];

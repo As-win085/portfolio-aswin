@@ -47,9 +47,9 @@ const Hero = () => {
               <h1 className="text-left">into Real Projects</h1>
             </div>
 
-            <p className="text-left text-white md:text-xl relative z-10 pointer-events-none">
-              Hi, I’m Aswin, a  Software Developer skilled in full-stack <br/>
-              web application development and data-driven problem solving.
+            <p className="text-left text-white/80 md:text-xl relative z-10 pointer-events-none leading-relaxed font-[Mona_Sans,sans-serif]">
+              Hi, I'm <span className="font-bold text-amber-400">Aswin</span>, a <span className="font-bold text-white">Software Developer</span> and <span className="font-bold text-white">AI/ML Engineer</span>.<br />
+              Specializing in building <span className="font-bold text-white">scalable applications</span>, <span className="font-bold text-white">intelligent systems</span>, and <span className="font-bold text-white">data-driven solutions</span>.
             </p>
 
             {/*<Button

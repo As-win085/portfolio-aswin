@@ -50,24 +50,26 @@ const Projects = () => {
 
   return (
     <div className="min-h-screen bg-black text-white py-20">
-      {/* Tabs */}
-      <div className="flex flex-col sm:flex-row justify-center gap-2 mb-16 sm:mb-6">
-        {tabs.map((tab) => (
-          <button
-            key={tab.id}
-            onClick={() => setCategory(tab.id)}
-            className={`flex-1 px-4 py-2.5 rounded-full font-semibold transition text-sm sm:px-6 sm:py-3 ${
-              category === tab.id ? tab.activeClass : "bg-white/5 text-white/60"
-            }`}
-            title={tab.title}
-          >
-            {tab.label}
-          </button>
-        ))}
-      </div>
+      <div className="w-[95%] max-w-screen-2xl mx-auto flex flex-col gap-8">
+        {/* Tabs */}
+        <div className="flex flex-col sm:flex-row justify-center gap-2">
+          {tabs.map((tab) => (
+            <button
+              key={tab.id}
+              onClick={() => setCategory(tab.id)}
+              className={`flex-1 px-4 py-2.5 rounded-full font-semibold transition text-sm sm:px-6 sm:py-3 ${
+                category === tab.id ? tab.activeClass : "bg-white/5 text-white/60"
+              }`}
+              title={tab.title}
+            >
+              {tab.label}
+            </button>
+          ))}
+        </div>
 
-      {/* Slider */}
-      <ProjectSlider projects={projectsInCategory} accent={activeTab?.accent} />
+        {/* Slider */}
+        <ProjectSlider projects={projectsInCategory} accent={activeTab?.accent} />
+      </div>
     </div>
   );
 };
