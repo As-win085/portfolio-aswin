@@ -218,7 +218,7 @@ const aiGenerativeAiProjects = [
     tags: ["Generative AI", "RAG", "LLM", "Document Intelligence", "Vector Search"],
     github: "https://github.com/As-win085/DocuMind-RAG",
     demo: null,
-    background: "from-purple-500/20 via-violet-500/10 to-black",
+    background: "from-violet-600/25 via-purple-500/10 to-black",
   },
   {
     id: "ai-tech-consultant",
@@ -237,7 +237,7 @@ const aiGenerativeAiProjects = [
     tags: ["Generative AI", "Multi-agent", "Conversational AI", "Knowledge Management"],
     github: null,
     demo: null,
-    background: "from-indigo-500/20 via-blue-500/10 to-slate-950",
+    background: "from-purple-500/20 via-violet-400/10 to-slate-950",
   },
 ];
 
@@ -259,7 +259,7 @@ const aiAgentsAutomationProjects = [
     tags: ["AI Agents", "Intelligent Automation", "OCR", "Document Intelligence", "LLM Extraction"],
     github: "https://github.com/As-win085/Business-Process-Automation-Agent",
     demo: null,
-    background: "from-orange-500/20 via-red-500/10 to-black",
+    background: "from-orange-500/25 via-amber-500/10 to-black",
   },
   {
     id: "b2b-ai-agent-network",
@@ -278,7 +278,7 @@ const aiAgentsAutomationProjects = [
     tags: ["AI Agents", "Orchestration", "Multi-tenant", "Event-driven", "Semantic Search"],
     github: "https://github.com/As-win085/B2B-AI-Agent-Network",
     demo: null,
-    background: "from-red-500/20 via-orange-500/10 to-black",
+    background: "from-amber-500/20 via-orange-400/10 to-black",
   },
 ];
 
@@ -301,7 +301,7 @@ const softwareEngineeringProjects = [
     tags: ["Full-Stack", "React", "Python", "Django", "Budget Management"],
     github: "https://github.com/As-win085/smart-expense-and-budget-management-system",
     demo: null,
-    background: "from-emerald-500/20 via-green-500/10 to-black",
+    background: "from-cyan-500/25 via-teal-500/10 to-black",
   },
   {
     id: "recruitment-api",
@@ -321,7 +321,7 @@ const softwareEngineeringProjects = [
     tags: ["API", "Node.js", "Express.js", "MongoDB", "Recruitment"],
     github: "https://github.com/As-win085/recruitment-api",
     demo: null,
-    background: "from-indigo-500/25 via-blue-500/10 to-slate-950",
+    background: "from-teal-500/20 via-cyan-400/10 to-slate-950",
   },
   {
     id: "twitter-clone-api",
@@ -339,7 +339,7 @@ const softwareEngineeringProjects = [
     tags: ["API", "Node.js", "Express.js", "MySQL", "Social Media"],
     github: "https://github.com/As-win085/Software-Development/tree/main/Node.js%26Express/twitter-clone-backend",
     demo: null,
-    background: "from-purple-600/20 via-indigo-500/10 to-black",
+    background: "from-cyan-600/20 via-sky-500/10 to-black",
   },
   {
     id: "weather-forecasting",
@@ -357,7 +357,7 @@ const softwareEngineeringProjects = [
     tags: ["Frontend", "HTML", "CSS", "JavaScript", "Weather"],
     github: "https://github.com/As-win085/Weather-Forecasting",
     demo: "https://weathercast33.ccbp.tech/",
-    background: "from-blue-500/20 via-purple-500/10 to-black",
+    background: "from-sky-500/20 via-cyan-400/10 to-black",
   },
 ];
 
@@ -380,7 +380,7 @@ const dataScienceMLProjects = [
     tags: ["Deep Learning", "CNN", "Image Classification", "TensorFlow", "Digit Recognition"],
     github: "https://github.com/As-win085/Data-Science-Projects/tree/main/Deep-Learning/DigiNet",
     demo: null,
-    background: "from-cyan-500/20 via-blue-600/10 to-black",
+    background: "from-blue-600/25 via-indigo-500/10 to-black",
   },
   {
     id: "fashion-classifier",
@@ -399,7 +399,7 @@ const dataScienceMLProjects = [
     tags: ["Deep Learning", "CNN", "Fashion Classification", "TensorFlow", "Image Classification"],
     github: "https://github.com/As-win085/Data-Science-Projects/tree/main/Deep-Learning/Fashion-Image-Classifier",
     demo: null,
-    background: "from-orange-500/20 via-red-500/10 to-black",
+    background: "from-blue-500/20 via-sky-500/10 to-black",
   },
   {
     id: "aqua-check",
@@ -418,7 +418,7 @@ const dataScienceMLProjects = [
     tags: ["Machine Learning", "SVM", "Water Quality", "Classification", "Environmental"],
     github: "https://github.com/As-win085/Data-Science-Projects/tree/main/supervised/Aqua-Check",
     demo: null,
-    background: "from-blue-500/20 via-purple-500/10 to-black",
+    background: "from-indigo-500/25 via-blue-400/10 to-black",
   },
   {
     id: "gluco-track",
@@ -437,7 +437,7 @@ const dataScienceMLProjects = [
     tags: ["Machine Learning", "Regression", "Predictive Modelling", "Healthcare", "Multimodal"],
     github: "https://github.com/As-win085/Data-Science-Projects/tree/main/supervised/Gluco-Track",
     demo: null,
-    background: "from-zinc-500/20 via-gray-500/10 to-black",
+    background: "from-blue-400/20 via-indigo-400/10 to-black",
   },
 ];
 
@@ -459,7 +459,7 @@ const dataAnalyticsForecastingProjects = [
     tags: ["Forecasting", "Inventory Optimization", "Time-Series", "Statistics", "Operations"],
     github: "https://github.com/As-win085/Hotel-Bar-Forecasting",
     demo: null,
-    background: "from-teal-500/20 via-lime-500/10 to-black",
+    background: "from-emerald-500/25 via-teal-400/10 to-black",
   },
 ];
 
