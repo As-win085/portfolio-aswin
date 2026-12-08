@@ -1,7 +1,6 @@
 import { useState } from "react";
 import ProjectSlider from "../components/projectSlider";
 import { getProjectsByCategory } from "../constants";
-import { motion } from "framer-motion";
 
 const Projects = () => {
   const [category, setCategory] = useState("ai-generative-ai");
