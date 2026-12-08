@@ -3,7 +3,7 @@ import Projects from "../sections/project";
 
 const ProjectsPage = () => {
     return (
-        <div>
+        <div className="pt-16">
             <NavBar home={false} />
             <Projects />
         </div>

@@ -3,7 +3,7 @@ import NavBar from '../components/NavBar';
 
 const Internships = () => {
     return (
-        <div>
+        <div className="pt-16">
             <NavBar home={false} />
             <Experience />
         </div>

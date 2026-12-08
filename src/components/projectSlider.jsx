@@ -5,17 +5,33 @@ import { Link } from "react-router-dom";
 
 const ProjectSlider = ({ projects, accent }) => {
   const [index, setIndex] = useState(0);
+  const effectiveProjects = projects || [];
 
   const paginate = (dir) => {
-
-    setIndex((prev) => (prev + dir + projects.length) % projects.length);
+    setIndex((prev) => {
+      if (effectiveProjects.length === 0) return 0;
+      return (prev + dir + effectiveProjects.length) % effectiveProjects.length;
+    });
   };
+
+  // If no projects, render empty state
+  if (effectiveProjects.length === 0) {
+    return (
+      <div className="relative w-full max-w-6xl mx-auto rounded-3xl p-6 bg-gray-900 text-white/60">
+        <p className="text-center text-sm">No projects to display</p>
+      </div>
+    );
+  }
+
+  // Ensure index is within bounds
+  const safeIndex = Math.max(0, Math.min(index, effectiveProjects.length - 1));
+  const currentProject = effectiveProjects[safeIndex];
 
   return (
     <div
       className={`relative w-[92%] max-w-6xl mx-auto rounded-3xl 
       p-6 sm:p-8 md:p-10
-      bg-gradient-to-br ${projects[index].background}
+      bg-gradient-to-br ${currentProject.background}
       backdrop-blur-xl border border-white/10
       shadow-[0_40px_120px_rgba(0,0,0,0.6)]`}
     >
@@ -42,8 +58,8 @@ const ProjectSlider = ({ projects, accent }) => {
           <AnimatePresence mode="wait">
             <motion.img
               key={index}
-              src={projects[index].img}
-              alt={projects[index].name}
+              src={currentProject.background || '/images/placeholder.svg'}
+              alt={currentProject.title}
               initial={{ scale: 0.7, opacity: 0, rotateY: 40 }}
               animate={{ scale: 1, opacity: 1, rotateY: 0 }}
               exit={{ scale: 0.7, opacity: 0, rotateY: -40 }}
@@ -69,18 +85,18 @@ const ProjectSlider = ({ projects, accent }) => {
             border border-white/10"
           >
             <h2 className="text-2xl sm:text-3xl font-bold mb-4">
-              {projects[index].name}
+              {currentProject.title}
             </h2>
 
             <ul className="space-y-2 text-sm sm:text-base text-white/80 md:text-left">
-              {projects[index].description.map((d, i) => (
+              {currentProject.description.map((d, i) => (
                 <li key={i}>• {d}</li>
               ))}
             </ul>
 
             {/* TECH STACK */}
             <div className="flex flex-wrap gap-2 mt-4">
-              {projects[index].techStack.map((tech, i) => (
+              {currentProject.technologies.map((tech, i) => (
                 <span
                   key={i}
                   className="px-3 py-1 text-xs sm:text-sm rounded-full
@@ -93,8 +109,8 @@ const ProjectSlider = ({ projects, accent }) => {
 
             {/* MOBILE IMAGE */}
             <motion.img
-              src={projects[index].img}
-              alt={projects[index].name}
+              src={currentProject.background || '/images/placeholder.svg'}
+              alt={currentProject.title}
               initial={{ opacity: 0, scale: 0.9 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ delay: 0.2 }}
@@ -106,7 +122,7 @@ const ProjectSlider = ({ projects, accent }) => {
 
             {/* BUTTON */}
             <Link
-              to={projects[index].gitRepo}
+              to={currentProject.github}
               target="_blank"
               rel="noopener noreferrer"
               className="mt-6 inline-flex items-center gap-2 px-5 py-2

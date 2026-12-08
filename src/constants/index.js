@@ -24,10 +24,9 @@ const navOther = [
   },
 
   {
-    name: "Resume",
-    link: "https://drive.google.com/file/d/1hplroFtrA15dv7YzYOO_73am13nNMUEV/view?usp=sharing",
+    name: "Resume Updated",
+    link: "https://drive.google.com/file/d/1uNDlksFJG76zEI-zCEGkU7fV23neAnqL/view?usp=sharing",
   },
-
 ];
 
 const navHome = [
@@ -49,7 +48,7 @@ const navHome = [
   },
   {
     name: "Resume",
-    link: "https://drive.google.com/file/d/1MWXVm4a9HfP-s7BTor8WZUjaNaDZW5bu/view?usp=drive_link",
+    link: "https://drive.google.com/file/d/1uNDlksFJG76zEI-zCEGkU7fV23neAnqL/view?usp=sharing",
   },
   {
     name: "Contact",
@@ -192,24 +191,125 @@ const techStackImgs = [
   },
 ];
 
-const softwareProjects = [
+/**
+ * Unified project data structure with 5 categories:
+ * - ai-generative-ai: LLM, RAG, embeddings, vector databases, conversational AI
+ * - ai-agents-automation: AI agents, business process automation, multi-agent systems
+ * - software-engineering: Full-stack applications, backend development, REST APIs
+ * - data-science-ml: Classification, predictive modelling, deep learning
+ * - data-analytics-forecasting: Time-series forecasting, statistical analysis
+ */
+
+const aiGenerativeAiProjects = [
   {
-    name: "Smart Expense and Budget Management System",
-    img: "/images/expense.png",
+    id: "documind",
+    title: "DocuMind",
+    category: "ai-generative-ai",
+    subcategory: "RAG & Document Intelligence",
+    status: "completed",
+    featured: true,
+    description: [
+      "A Hybrid RAG Enterprise Document Assistant that combines retrieval-augmented generation with BM25 keyword search and CrossEncoder reranking.",
+      "Provides grounded answers with citation verification for enterprise document search use cases.",
+      "Integrates Gemini API for LLM responses and Sentence Transformers for embedding generation.",
+      "Built with FastAPI backend and ChromaDB vector store for scalable semantic search.",
+    ],
+    technologies: ["Python", "FastAPI", "ChromaDB", "Gemini API", "BM25", "CrossEncoder", "Sentence Transformers"],
+    tags: ["Generative AI", "RAG", "LLM", "Document Intelligence", "Vector Search"],
+    github: "https://github.com/As-win085/DocuMind-RAG",
+    demo: null,
+    background: "from-purple-500/20 via-violet-500/10 to-black",
+  },
+  {
+    id: "ai-tech-consultant",
+    title: "AI Tech Consultant",
+    category: "ai-generative-ai",
+    subcategory: "Multi-Agent Knowledge Assistant",
+    status: "design-stage",
+    featured: true,
+    description: [
+      "Design-stage AI-powered knowledge and business assistance platform.",
+      "Includes Knowledge Brain for information retrieval, Inbox Agent for task management, and Meeting-to-Scope Agent for workflow clarification.",
+      "Built with Python, FastAPI, React, and LLMs for multi-agent orchestration.",
+      "Central focus is AI-powered knowledge management and business assistance capabilities.",
+    ],
+    technologies: ["Python", "FastAPI", "React", "LLMs", "RAG", "Multi-agent architecture"],
+    tags: ["Generative AI", "Multi-agent", "Conversational AI", "Knowledge Management"],
+    github: null,
+    demo: null,
+    background: "from-indigo-500/20 via-blue-500/10 to-slate-950",
+  },
+];
+
+const aiAgentsAutomationProjects = [
+  {
+    id: "business-process-automation",
+    title: "AI-Powered Business Process Automation Agent",
+    category: "ai-agents-automation",
+    subcategory: "Intelligent Automation & OCR",
+    status: "completed",
+    featured: true,
+    description: [
+      "Implementation of an intelligent automation agent for business process automation.",
+      "Includes invoice processing, document intelligence, business-rule validation, duplicate detection, and human approval workflows.",
+      "Built with FastAPI, LLM API, OCR integration, Celery task queue, Redis, and PostgreSQL.",
+      "Backend foundation and invoice-processing pipeline verified as complete; full end-to-end pipeline under active development.",
+    ],
+    technologies: ["Python", "FastAPI", "LLM API", "OCR", "Celery", "Redis", "PostgreSQL", "Scikit-learn"],
+    tags: ["AI Agents", "Intelligent Automation", "OCR", "Document Intelligence", "LLM Extraction"],
+    github: "https://github.com/As-win085/Business-Process-Automation-Agent",
+    demo: null,
+    background: "from-orange-500/20 via-red-500/10 to-black",
+  },
+  {
+    id: "b2b-ai-agent-network",
+    title: "Enterprise AI Agent Automation & Orchestration Platform (B2B AI Agent Network)",
+    category: "ai-agents-automation",
+    subcategory: "Multi-Tenant Agent Infrastructure",
+    status: "implemented",
+    featured: true,
+    description: [
+      "Backend-implemented multi-tenant AI agent infrastructure with authentication, semantic embeddings, and event-driven processing.",
+      "Built with FastAPI, PostgreSQL (pgvector), Redis Streams, RabbitMQ, and Celery for distributed task processing.",
+      "Provides the foundation for a B2B AI agent network with semantic search and orchestration capabilities.",
+      "Presented as implemented backend rather than fully completed end-to-end agent product.",
+    ],
+    technologies: ["Python", "FastAPI", "PostgreSQL", "pgvector", "Redis Streams", "RabbitMQ", "Celery"],
+    tags: ["AI Agents", "Orchestration", "Multi-tenant", "Event-driven", "Semantic Search"],
+    github: "https://github.com/As-win085/B2B-AI-Agent-Network",
+    demo: null,
+    background: "from-red-500/20 via-orange-500/10 to-black",
+  },
+];
+
+const softwareEngineeringProjects = [
+  {
+    id: "smart-expense",
+    title: "Smart Expense and Budget Management System",
+    category: "software-engineering",
+    subcategory: "Full-Stack Development",
+    status: "completed",
+    featured: true,
     description: [
       "A Smart Expense & Budget Management System helps users track income and expenses in a structured and organized way.",
       "Enables category-wise expense recording and budget creation to control monthly spending.",
       "Provides visual reports and analytics to understand spending patterns and trends.",
       "Sends alerts or notifications when users approach or exceed budget limits.",
-      "Ensures secure access and data management with a user-friendly, responsive interface."
+      "Ensures secure access and data management with a user-friendly, responsive interface.",
     ],
-    gitRepo: "https://github.com/As-win085/smart-expense-and-budget-management-system",
-    techStack: ["React.js", "Python", "Django", "mySQL","Celery"],
+    technologies: ["React.js", "Python", "Django", "mySQL", "Celery"],
+    tags: ["Full-Stack", "React", "Python", "Django", "Budget Management"],
+    github: "https://github.com/As-win085/smart-expense-and-budget-management-system",
+    demo: null,
     background: "from-emerald-500/20 via-green-500/10 to-black",
   },
   {
-    name: "Recruitment API",
-    img: "/images/Recruitment.png",
+    id: "recruitment-api",
+    title: "Recruitment API",
+    category: "software-engineering",
+    subcategory: "Backend/API Development",
+    status: "completed",
+    featured: true,
     description: [
       "A Recruitment API provides a set of endpoints for managing job listings, candidate applications, and recruitment workflows.",
       "Supports CRUD operations for job postings, candidate profiles, and application tracking.",
@@ -217,95 +317,202 @@ const softwareProjects = [
       "Integrates with external systems like email services and ATS platforms.",
       "Designed to be scalable and maintainable for enterprise-level recruitment needs.",
     ],
-    gitRepo: "https://github.com/As-win085/recruitment-api",
-    techStack: ["Node.js", "Express.js", "MongoDB"],
+    technologies: ["Node.js", "Express.js", "MongoDB"],
+    tags: ["API", "Node.js", "Express.js", "MongoDB", "Recruitment"],
+    github: "https://github.com/As-win085/recruitment-api",
+    demo: null,
     background: "from-indigo-500/25 via-blue-500/10 to-slate-950",
   },
   {
-    name: "Twitter Clone API",
-    img: "/images/Twitter.png",
+    id: "twitter-clone-api",
+    title: "Twitter Clone API",
+    category: "software-engineering",
+    subcategory: "Backend/API Development",
+    status: "completed",
+    featured: true,
     description: [
       "A Twitter Clone API provides a set of endpoints for managing tweets, user profiles, and social interactions.",
       "Supports CRUD operations for tweets, user profiles, and follower relationships.",
       "Includes authentication and authorization mechanisms to secure sensitive data.",
     ],
-    gitRepo: "https://github.com/As-win085/Software-Development/tree/main/Node.js%26Express/twitter-clone-backend",
-    techStack: ["Node.js", "Express.js", "MySQL"],
+    technologies: ["Node.js", "Express.js", "MySQL"],
+    tags: ["API", "Node.js", "Express.js", "MySQL", "Social Media"],
+    github: "https://github.com/As-win085/Software-Development/tree/main/Node.js%26Express/twitter-clone-backend",
+    demo: null,
     background: "from-purple-600/20 via-indigo-500/10 to-black",
   },
-   {
-    name: "Weather Forecasting",
-    img: "/images/weather.png",
+  {
+    id: "weather-forecasting",
+    title: "Weather Forecasting",
+    category: "software-engineering",
+    subcategory: "Frontend Web Development",
+    status: "completed",
+    featured: true,
     description: [
-      "A Smart Expense & Budget Management System helps users track income and expenses in a structured and organized way.",
-      "Enables category-wise expense recording and budget creation to control monthly spending.",
-      "Provides visual reports and analytics to understand spending patterns and trends.",
-      "Sends alerts or notifications when users approach or exceed budget limits.",
-      "Ensures secure access and data management with a user-friendly, responsive interface."
+      "A weather forecasting web application providing current conditions and forecasts.",
+      "Built with responsive HTML, CSS, and JavaScript for cross-device compatibility.",
+      "Offers a user-friendly interface for checking weather information.",
     ],
-    gitRepo: "https://weathercast33.ccbp.tech/",
-    techStack: ["HTML", "CSS", "JavaScript"],
+    technologies: ["HTML", "CSS", "JavaScript"],
+    tags: ["Frontend", "HTML", "CSS", "JavaScript", "Weather"],
+    github: "https://github.com/As-win085/Weather-Forecasting",
+    demo: "https://weathercast33.ccbp.tech/",
     background: "from-blue-500/20 via-purple-500/10 to-black",
   },
+];
 
-  
-] 
-
-
-const dataScienceProjects = [
+const dataScienceMLProjects = [
   {
-    name: "Digi Net",
-    img: "/images/Digi.png",
+    id: "digi-net",
+    title: "Digi Net – Handwritten Digit Recognition",
+    category: "data-science-ml",
+    subcategory: "Deep Learning / Image Classification",
+    status: "completed",
+    featured: true,
     description: [
-      "Deep Learning Framework: The model is built using TensorFlow and Keras, leveraging a Convolutional Neural Network (CNN) specifically optimized for spatial hierarchy in 2D images.Preprocessing Pipeline: To ensure faster convergence, the $28 \times 28$ grayscale images are normalized to a $[0, 1]$ range, and the labels are converted via one-hot encoding for categorical classification.",
-      "Hierarchical Architecture: The network utilizes multiple Convolutional layers for feature extraction (edges, curves, and loops) and Max-Pooling layers for spatial downsampling to reduce computational load.",
-      "Regularization & Optimization: To prevent overfitting, the architecture incorporates Dropout layers, which randomly deactivate neurons during training, ensuring the model generalizes well to new, unseen handwriting.",
-      "Performance Analytics: The project moves beyond simple accuracy by utilizing a Confusion Matrix to identify specific digit misclassifications (e.g., distinguishing a '4' from a '9') and visualizing loss/accuracy curves."
+      "Deep Learning framework using TensorFlow and Keras with a Convolutional Neural Network (CNN) optimized for spatial hierarchy in 2D images.",
+      "Preprocessing pipeline normalizes 28x28 grayscale images to [0, 1] range with one-hot encoded labels.",
+      "Hierarchical architecture utilizes multiple Convolutional layers for feature extraction and Max-Pooling layers for spatial downsampling.",
+      "Incorporates Dropout regularization to prevent overfitting and ensure model generalization.",
+      "Performance analytics via Confusion Matrix and loss/accuracy curve visualization.",
     ],
-    gitRepo: "https://github.com/As-win085/Data-Science-Projects/tree/main/Deep-Learning/DigiNet%3A%20(Handwritten-Digit-Recognition)",
-    techStack: ["Python", "TensorFlow", "Keras", "Matplotlib","Seaborn","Numpy","Pandas"],
+    technologies: ["Python", "TensorFlow", "Keras", "Matplotlib", "Seaborn", "Numpy", "Pandas"],
+    tags: ["Deep Learning", "CNN", "Image Classification", "TensorFlow", "Digit Recognition"],
+    github: "https://github.com/As-win085/Data-Science-Projects/tree/main/Deep-Learning/DigiNet",
+    demo: null,
     background: "from-cyan-500/20 via-blue-600/10 to-black",
   },
   {
-    name: "Fashon Image Classifier",
-    img: "/images/Fashon.png",
+    id: "fashion-classifier",
+    title: "Fashion Image Classifier",
+    category: "data-science-ml",
+    subcategory: "Deep Learning / Image Classification",
+    status: "completed",
+    featured: true,
     description: [
-      "Hierarchical Feature Extraction: The model utilizes multiple Convolutional layers to detect low-level features (edges of a sleeve) and high-level features (the silhouette of a sneaker), providing a deeper understanding of garment structure.",
-      "Advanced Regularization: To combat the complexity of fashion textures, the architecture integrates Dropout and Batch Normalization, ensuring the model doesn't overfit to specific patterns in the training set and remains stable during learning.",
-      "Data Transformation: Input images are normalized to a scale of 0 to 1, and class labels are processed via One-Hot Encoding, enabling the final Softmax layer to output clear probability distributions across 10 categories.",
-      "Comprehensive Evaluation: Performance is measured using a Confusion Matrix, which is particularly useful for this dataset to identify 'class confusion' (e.g., when the model misidentifies a 'Shirt' as a 'T-shirt')."
+      "Hierarchical feature extraction model utilizing multiple Convolutional layers to detect low-level features (edges of a sleeve) and high-level features (silhouette of a sneaker).",
+      "Integrates Dropout and Batch Normalization for advanced regularization against texture overfitting.",
+      "Input images normalized to 0-1 scale with One-Hot Encoding for final Softmax probability distributions across 10 categories.",
+      "Comprehensive evaluation using Confusion Matrix to identify class confusion (e.g., Shirt vs. T-shirt).",
     ],
-    gitRepo: "https://github.com/As-win085/Data-Science-Projects/tree/main/Deep-Learning/Fashion-Image-Classifier",
-    techStack: ["Python", "TensorFlow", "Keras", "Matplotlib","Seaborn","Numpy","Pandas"],
+    technologies: ["Python", "TensorFlow", "Keras", "Matplotlib", "Seaborn", "Numpy", "Pandas"],
+    tags: ["Deep Learning", "CNN", "Fashion Classification", "TensorFlow", "Image Classification"],
+    github: "https://github.com/As-win085/Data-Science-Projects/tree/main/Deep-Learning/Fashion-Image-Classifier",
+    demo: null,
     background: "from-orange-500/20 via-red-500/10 to-black",
   },
   {
-    name: "Aqua Check: Safe Water Potability Classifier",
-    img: "/images/Aqua.png",
+    id: "aqua-check",
+    title: "Aqua Check – Safe Water Potability Classifier",
+    category: "data-science-ml",
+    subcategory: "Machine Learning / Classification",
+    status: "completed",
+    featured: true,
     description: [
-      "Implemented and tuned an SVM classifier, achieving strong performance in classifying water potability.",
-      "Applied techniques such as feature scaling (StandardScaler/MinMaxScaler) and data visualization for deeper insights.",
+      "Implemented and tuned an SVM classifier achieving strong performance in classifying water potability.",
+      "Applied feature scaling (StandardScaler/MinMaxScaler) and data visualization for deeper insights.",
       "Evaluated model using confusion matrix, accuracy, precision, and recall metrics.",
-      "Gained practical experience in building classifiers for real-world environmental safety data."
+      "Gained practical experience building classifiers for real-world environmental safety data.",
     ],
-    gitRepo: "https://github.com/As-win085/Data-Science-Projects/tree/main/supervised/Aqua-Check-Safe-Water-Portability-Classifier",
-    techStack: ["Python", "Matplotlib","Seaborn","Numpy","Pandas"],
+    technologies: ["Python", "Matplotlib", "Seaborn", "Numpy", "Pandas"],
+    tags: ["Machine Learning", "SVM", "Water Quality", "Classification", "Environmental"],
+    github: "https://github.com/As-win085/Data-Science-Projects/tree/main/supervised/Aqua-Check",
+    demo: null,
     background: "from-blue-500/20 via-purple-500/10 to-black",
   },
   {
-    name: "Gluco-Track: Blood Glucose Level Prediction System",
-    img: "/images/Gluco.png",
+    id: "gluco-track",
+    title: "Gluco-Track – Blood Glucose Level Prediction System",
+    category: "data-science-ml",
+    subcategory: "Machine Learning / Predictive Modelling",
+    status: "completed",
+    featured: true,
     description: [
-      "Multimodal Data Integration: The system synthesizes diverse non-invasive data streams—including heart rate (BPM), skin temperature, and macronutrient intake—to identify complex patterns that influence glycemic variability.",
-      "Regression-Based Forecasting: Unlike simple classifiers, this project utilizes advanced Regression algorithms (such as Random Forest Regressor or Gradient Boosting) to predict continuous numerical values for blood glucose levels ($mg/dL$).",
-      "Temporal Feature Engineering: The model accounts for the \"lag effect\" in metabolic processes, processing time-series data to understand how a specific meal or physical activity affects glucose levels hours later.",
-      "Precision Healthcare Analytics: The project evaluates performance using metrics like Mean Absolute Error (MAE) and Root Mean Square Error (RMSE), ensuring the predictions stay within clinically safe margins for patient monitoring."
+      "Multimodal data integration system synthesizing heart rate (BPM), skin temperature, and macronutrient intake to identify patterns influencing glycemic variability.",
+      "Regression-based forecasting using advanced algorithms (Random Forest Regressor or Gradient Boosting) to predict continuous blood glucose levels (mg/dL).",
+      "Temporal feature engineering accounts for the 'lag effect' in metabolic processes using time-series data.",
+      "Precision healthcare analytics using MAE and RMSE metrics to ensure predictions stay within clinically safe margins.",
     ],
-    gitRepo: "https://github.com/As-win085/Data-Science-Projects/tree/main/supervised/Gluco-Track",
-    techStack: ["Python", "Matplotlib","Seaborn","Numpy","Pandas"],
+    technologies: ["Python", "Matplotlib", "Seaborn", "Numpy", "Pandas"],
+    tags: ["Machine Learning", "Regression", "Predictive Modelling", "Healthcare", "Multimodal"],
+    github: "https://github.com/As-win085/Data-Science-Projects/tree/main/supervised/Gluco-Track",
+    demo: null,
     background: "from-zinc-500/20 via-gray-500/10 to-black",
   },
-]
+];
 
+const dataAnalyticsForecastingProjects = [
+  {
+    id: "hotel-bar-forecast",
+    title: "Hotel Bar Inventory Forecasting & Par Level Recommendation System",
+    category: "data-analytics-forecasting",
+    subcategory: "Time-Series Forecasting & Inventory Optimization",
+    status: "completed",
+    featured: true,
+    description: [
+      "Implemented forecasting system using Python, Pandas, NumPy, and SciPy for hotel bar inventory optimization.",
+      "Uses Croston/SBA (Synthetic Balanced Approach) and statistical forecasting methods for demand prediction.",
+      "Computes safety stock levels and reorder points to prevent stockouts and overstocking.",
+      "Includes simulation-based performance evaluation with service level analysis and cost optimization.",
+    ],
+    technologies: ["Python", "Pandas", "NumPy", "SciPy", "Croston/SBA", "Statistical Forecasting"],
+    tags: ["Forecasting", "Inventory Optimization", "Time-Series", "Statistics", "Operations"],
+    github: "https://github.com/As-win085/Hotel-Bar-Forecasting",
+    demo: null,
+    background: "from-teal-500/20 via-lime-500/10 to-black",
+  },
+];
 
-export { words, navHome, navOther,expCards, expLogos, techStackIcons, techStackImgs,softwareProjects,dataScienceProjects };
+/**
+ * Unified projects array - all 13 projects across 5 categories
+ * Maintains backward compatibility with: name, img, description, techStack, background, gitRepo
+ */
+const projects = [
+  ...aiGenerativeAiProjects,
+  ...aiAgentsAutomationProjects,
+  ...softwareEngineeringProjects,
+  ...dataScienceMLProjects,
+  ...dataAnalyticsForecastingProjects,
+];
+
+/**
+ * Category mapping for the Portfolio filtering component.
+ * Maps the 5 category names to their respective project arrays.
+ */
+export const categoryMap = {
+  "ai-generative-ai": aiGenerativeAiProjects,
+  "ai-agents-automation": aiAgentsAutomationProjects,
+  "software-engineering": softwareEngineeringProjects,
+  "data-science-ml": dataScienceMLProjects,
+  "data-analytics-forecasting": dataAnalyticsForecastingProjects,
+};
+
+/**
+ * Helper to get projects by category name.
+ * Used by the Portfolio component to filter projects.
+ */
+export const getProjectsByCategory = (category) => {
+  return categoryMap[category] || [];
+};
+
+/**
+ * Get all projects (alias for the main projects array).
+ */
+export { projects };
+
+/**
+ * Keep exported constants for backward compatibility and other components.
+ */
+export { words, navOther, navHome, expCards, expLogos, techStackIcons, techStackImgs };
+
+/**
+ * Featured projects - AI projects first, then others in category order.
+ * Used for the Featured Projects section above category filters.
+ */
+export const featuredProjects = [
+  ...aiGenerativeAiProjects.filter((p) => p.featured),
+  ...aiAgentsAutomationProjects.filter((p) => p.featured),
+  ...softwareEngineeringProjects.filter((p) => p.featured),
+  ...dataScienceMLProjects.filter((p) => p.featured),
+  ...dataAnalyticsForecastingProjects.filter((p) => p.featured),
+];
